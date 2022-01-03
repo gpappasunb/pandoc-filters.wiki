@@ -15,6 +15,23 @@ These are invalid:
 
 > NOTE: this (not in the first column)
 
+### Comparison to original syntax
+
+* Traditional syntax
+
+        ::: note
+        Note text
+        :::
+
+        Other text
+
+* New syntax after applying the filter
+
+        NOTE: Note text
+
+        Other text
+
+
 ## Configuration
 
 The default admonition names/classes are coded in the LINKS dictionary. The keys represent the admonition text (without the `: `) and the value represents the class (HTML)/environment (LaTeX/beamer) that the paragraph will be enclosed into.
