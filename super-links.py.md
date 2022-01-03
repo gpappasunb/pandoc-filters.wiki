@@ -85,7 +85,7 @@ For instance:
 
             ![thale cress](https://en.wikipedia.org/wiki/Arabidopsis_thaliana)
 
-*With filter
+* With filter
 
             [Arabidopsis_thaliana]{#l .wiki}
 
